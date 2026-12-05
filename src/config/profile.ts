@@ -8,7 +8,7 @@ export const profile = {
   name: { en: 'TAREK MUKHTAR', ar: 'طارق مختار' } satisfies Localized,
   title: { en: 'Full-Stack Developer', ar: 'مطوّر Full-Stack' } satisfies Localized,
   location: { en: 'Tripoli, Libya', ar: 'طرابلس، ليبيا' } satisfies Localized,
-  email: '11talkomse@gmail.com',
+  email: 'talkomse11@gmail.com',
   github: 'https://github.com/TristanAlkomse-maker' as string | null,
   /** Full international number without "+" or spaces, e.g. "218910000000". */
   whatsapp: '218930544909' as string | null,

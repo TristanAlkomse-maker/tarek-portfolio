@@ -49,7 +49,7 @@ border, 40px radius, no fake notch brand) grouped 2–3 side by side on a dark s
 - name: TAREK MUKHTAR / طارق مختار
 - title: Full-Stack Developer / مطوّر Full-Stack
 - location: Tripoli, Libya / طرابلس، ليبيا
-- email: 11talkomse@gmail.com
+- email: talkomse11@gmail.com
 - github: https://github.com/TristanAlkomse-maker
 - whatsapp: null, linkedin: null  (hide link when null)
 - cvUrl: /documents/Tarek-Mukhtar-CV.pdf

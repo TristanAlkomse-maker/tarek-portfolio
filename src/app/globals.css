@@ -1,0 +1,281 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   Design tokens. Minimal Luxury (SPEC §3).
+   Dark is the default theme; light mode via [data-theme='light'].
+------------------------------------------------------------------- */
+:root,
+[data-theme='dark'] {
+  --c-bg: #101010;
+  --c-bg-2: #191919;
+  --c-surface: #222222;
+  --c-fg: #f4f1ea; /* warm ivory */
+  --c-fg-strong: #ffffff;
+  --c-muted: #92908b; /* 5.9:1 on #101010, AA for body text */
+  --c-border: #33312e;
+  --c-border-soft: #26241f;
+  --c-gold: #c6ae82;
+  --c-gold-ink: #c6ae82; /* gold used as text */
+  --c-invert-bg: #f4f1ea;
+  --c-invert-fg: #101010;
+  --c-device: #33312e;
+  --c-outline: #4d4a45;
+  --grain-opacity: 0.035;
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --c-bg: #f7f6f2;
+  --c-bg-2: #efede6;
+  --c-surface: #e8e5dc;
+  --c-fg: #171717;
+  --c-fg-strong: #0b0b0b;
+  --c-muted: #615e58; /* 6.1:1 on #F7F6F2 */
+  --c-border: #d9d5ca;
+  --c-border-soft: #e4e0d6;
+  --c-gold: #b39a6c;
+  --c-gold-ink: #6f5a36; /* darker champagne for AA text on ivory */
+  --c-invert-bg: #171717;
+  --c-invert-fg: #f7f6f2;
+  --c-device: #2a2826;
+  --c-outline: #c4bdae;
+  --grain-opacity: 0.025;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-bg-2: var(--c-bg-2);
+  --color-surface: var(--c-surface);
+  --color-fg: var(--c-fg);
+  --color-fg-strong: var(--c-fg-strong);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-border);
+  --color-line-soft: var(--c-border-soft);
+  --color-gold: var(--c-gold);
+  --color-gold-ink: var(--c-gold-ink);
+  --color-invert-bg: var(--c-invert-bg);
+  --color-invert-fg: var(--c-invert-fg);
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-ar: var(--font-ar-body), var(--font-manrope), Tahoma, sans-serif;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme {
+  --breakpoint-xs: 23.5rem;
+}
+
+/* ------------------------------------------------------------------
+   Base
+------------------------------------------------------------------- */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  background: var(--c-bg);
+  color: var(--c-fg);
+  font-family: var(--font-sans);
+  font-feature-settings: 'ss01', 'cv11';
+  line-height: 1.6;
+  overflow-x: clip;
+  transition:
+    background-color 0.4s var(--ease-lux),
+    color 0.4s var(--ease-lux);
+}
+
+html[lang='ar'] body {
+  font-family: var(--font-ar);
+  font-weight: 300;
+  line-height: 1.85;
+  font-feature-settings: normal;
+}
+
+/*
+ * Arabic display face: El Messiri for headings, the hero name, titles and the quote.
+ * Small labels (.eyebrow) stay in Alexandria. Generous line-height so diacritics and
+ * descenders never clip.
+ */
+html[lang='ar'] :is(h1, h2, h3, blockquote, .display, .font-ar-display):not(.eyebrow) {
+  font-family: var(--font-ar-display), var(--font-manrope), Tahoma, sans-serif;
+  line-height: 1.3;
+}
+/* UI text in Alexandria a little heavier than body copy. */
+html[lang='ar'] :is(nav, button, label, .eyebrow, dt, figcaption, select, input, textarea) {
+  font-weight: 400;
+}
+html[lang='ar'] :is(button, .eyebrow) {
+  font-weight: 500;
+}
+
+/* Never letter-space Arabic. */
+html[lang='ar'] * {
+  letter-spacing: 0 !important;
+}
+
+::selection {
+  background: var(--c-gold);
+  color: #101010;
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--c-gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Fine film grain, almost invisible, adds material depth. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ------------------------------------------------------------------
+   Utilities
+------------------------------------------------------------------- */
+@utility container-lux {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2.5rem;
+  }
+  @media (width >= 80rem) {
+    padding-inline: 3rem;
+  }
+}
+
+@utility section-pad {
+  padding-block: 96px;
+  @media (width >= 64rem) {
+    padding-block: 160px;
+  }
+}
+
+/* Small uppercase label (EN). Arabic gets normal case + slightly larger. */
+@utility eyebrow {
+  font-size: 0.6875rem;
+  line-height: 1.2;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  :lang(ar) & {
+    font-size: 0.8125rem;
+    text-transform: none;
+    font-weight: 500;
+  }
+}
+
+@utility display {
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  :lang(ar) & {
+    font-weight: 600;
+    line-height: 1.3;
+  }
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@utility outline-type {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--c-outline);
+}
+
+@utility hairline {
+  height: 1px;
+  background: var(--c-border);
+}
+
+/* Directional icons flip in RTL. */
+[dir='rtl'] .flip-rtl {
+  transform: scaleX(-1);
+}
+
+/* Signature: the gold line that draws under the hero name. */
+@keyframes draw-line {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.draw-line {
+  transform-origin: left center;
+  animation: draw-line 1.6s 0.5s var(--ease-lux) both;
+}
+[dir='rtl'] .draw-line {
+  transform-origin: right center;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.9s var(--ease-lux) both;
+}
+
+/* Duotone portrait: grayscale, warmed, sits into the charcoal. */
+.duotone {
+  filter: grayscale(1) contrast(1.12) brightness(0.78) sepia(0.22);
+}
+[data-theme='light'] .duotone {
+  filter: grayscale(1) contrast(1.02) brightness(1.02) sepia(0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Variant for light theme specific tweaks. */
+@custom-variant light (&:where([data-theme='light'], [data-theme='light'] *));
+/* Arabic-specific adjustments: `ar:text-4xl`, `lg:ar:text-6xl`. */
+@custom-variant ar (&:where(:lang(ar)));
+
+/* Explicit Arabic display face (used e.g. for the Arabic name on the English site). */
+.font-ar-display {
+  font-family: var(--font-ar-display), var(--font-manrope), Tahoma, sans-serif;
+}
+
+/* Alexandria body copy breathes at ~1.85. Low specificity: explicit leading-* classes still win. */
+:where(html[lang='ar']) :where(p, li, dd) {
+  --tw-leading: 1.85;
+  line-height: 1.85;
+}

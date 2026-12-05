@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "title": "Tarek Mukhtar | Full-Stack Developer",
+    "description": "Tarek Mukhtar is a full-stack developer in Tripoli, Libya, building web applications, ERP and POS systems, e-commerce platforms and mobile apps.",
+    "projectsTitle": "Projects | Tarek Mukhtar",
+    "projectsDescription": "Selected and recent work by Tarek Mukhtar: web applications, ERP and POS systems, e-commerce and mobile apps."
+  },
+  "nav": {
+    "about": "About",
+    "expertise": "Expertise",
+    "projects": "Projects",
+    "services": "Services",
+    "contact": "Contact",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content",
+    "home": "Home",
+    "primary": "Primary"
+  },
+  "ui": {
+    "language": "Language",
+    "switchTo": "Switch to {lang}",
+    "themeToDark": "Switch to dark theme",
+    "themeToLight": "Switch to light theme",
+    "backToTop": "Back to top",
+    "downloadCv": "Download CV",
+    "external": "opens in a new tab"
+  },
+  "hero": {
+    "title": "Full-Stack Developer",
+    "headline1": "Engineering Digital Experiences.",
+    "headline2": "Building Solutions That Matter.",
+    "supporting": "I design, build and engineer digital solutions for modern businesses.",
+    "ctaPrimary": "Explore My Work",
+    "ctaSecondary": "Let’s Connect",
+    "portraitAlt": "Portrait of Tarek Mukhtar",
+    "availability": {
+      "available": "Available for new projects",
+      "limited": "Limited availability",
+      "unavailable": "Currently booked"
+    },
+    "disciplines": "Web · ERP · POS · Mobile · Automation"
+  },
+  "about": {
+    "label": "About",
+    "title": "Beyond Writing Code.",
+    "p1": "I am a full-stack developer who turns ideas and business challenges into working digital products.",
+    "p2": "My work spans web applications, business management systems, point-of-sale solutions, e-commerce platforms, mobile applications and workflow automation.",
+    "p3": "I approach every project with a balance of engineering precision, thoughtful user experience and a clear understanding of the business goals behind the product.",
+    "edgeLabel": "A different starting point",
+    "edgeTitle": "Law, data, then code.",
+    "edgeBody": "Before software, I studied law (LL.M. in International Law, Belarusian State University) and gained hands-on experience in SQL database administration. That background means I read administrative, governmental and legal-office requirements the way the people who wrote them do, and I understand the procedure before I design the data model.",
+    "facts": {
+      "location": "Location",
+      "education": "Education",
+      "educationValue": "LL.M. International Law, Belarusian State University",
+      "languages": "Languages"
+    },
+    "stats": {
+      "projectsDelivered": "Projects delivered",
+      "solutionsDeveloped": "Solutions developed",
+      "technologiesUsed": "Technologies used"
+    }
+  },
+  "expertise": {
+    "label": "Expertise",
+    "title": "Six areas, one discipline.",
+    "intro": "Different kinds of software, approached the same way: understand the operation, model it carefully, then build an interface people want to use.",
+    "related": "Related",
+    "viewProjects": "View projects",
+    "items": {
+      "web": {
+        "title": "Web Applications",
+        "body": "Modern, responsive web applications with a robust frontend and a backend built to grow."
+      },
+      "erp": {
+        "title": "ERP & Business Management Systems",
+        "body": "Integrated platforms for running operations: employees, customers, finance, inventory and reporting in one place."
+      },
+      "pos": {
+        "title": "POS & Inventory Management",
+        "body": "Point-of-sale, stock control and sales workflows that keep every branch and every balance accurate."
+      },
+      "ecommerce": {
+        "title": "E-commerce Platforms",
+        "body": "Online stores and marketplaces with catalogs, ordering flows and the administration tools behind them."
+      },
+      "mobile": {
+        "title": "Mobile Applications",
+        "body": "Mobile experiences for Android and iOS with clear interfaces and reliable backend integration."
+      },
+      "automation": {
+        "title": "Automation & Integrations",
+        "body": "Connecting systems, integrating APIs and automating repetitive work to reduce manual operations."
+      }
+    }
+  },
+  "services": {
+    "label": "Services",
+    "title": "What I solve for you.",
+    "intro": "Each service starts from the problem it removes, not from the tools it uses.",
+    "items": {
+      "custom": {
+        "title": "Custom Software Development",
+        "problem": "Off-the-shelf tools force you to change how you work.",
+        "value": "Software shaped around your actual procedures, so the system adapts to the business and not the other way round."
+      },
+      "fullstack": {
+        "title": "Full-Stack Web Development",
+        "problem": "Frontend and backend handled by different people drift apart.",
+        "value": "One developer accountable for the interface, the API and the database, which means fewer handovers and a coherent product."
+      },
+      "erp": {
+        "title": "ERP System Development",
+        "problem": "Data lives in spreadsheets, notebooks and people’s heads.",
+        "value": "A single system for operations, finance and reporting, so decisions rest on numbers you can trust."
+      },
+      "pos": {
+        "title": "POS & Inventory Solutions",
+        "problem": "Stock never matches the shelves, and branches don’t talk to each other.",
+        "value": "Checkout, stock movements and transfers recorded in one place, with balances that stay correct."
+      },
+      "ecommerce": {
+        "title": "E-commerce Development",
+        "problem": "Customers can’t find, compare or order your products online.",
+        "value": "A store or marketplace with clear catalogs, filters and an admin side your team can actually run."
+      },
+      "mobile": {
+        "title": "Mobile Application Development",
+        "problem": "Your customers live on their phones, and your service doesn’t.",
+        "value": "Android and iOS apps from one codebase, designed for Arabic and English from day one."
+      },
+      "api": {
+        "title": "API Development & Integration",
+        "problem": "Systems that should share data don’t.",
+        "value": "Secure REST APIs and integrations that let your tools exchange data without manual re-entry."
+      },
+      "automation": {
+        "title": "Business Process Automation",
+        "problem": "Your team spends hours on repetitive, error-prone tasks.",
+        "value": "Workflows that run themselves, with fewer mistakes and more time for work that needs people."
+      },
+      "maintenance": {
+        "title": "Software Maintenance & Optimization",
+        "problem": "An existing system has become slow, fragile or hard to change.",
+        "value": "Careful fixes, performance work and refactoring that extend the life of what you already have."
+      }
+    }
+  },
+  "work": {
+    "label": "Selected Work",
+    "title": "Work that runs real operations.",
+    "intro": "Public products, private client systems and concepts, each labelled for what it is.",
+    "allProjects": "All projects",
+    "viewCase": "View case study",
+    "privateLabel": "Private client project",
+    "conceptLabel": "Concept",
+    "comingSoon": "Screenshots coming soon",
+    "count": "{count, plural, one {# project} other {# projects}}"
+  },
+  "categories": {
+    "all": "All Projects",
+    "web": "Web Applications",
+    "erp": "ERP Systems",
+    "pos": "POS Systems",
+    "ecommerce": "E-commerce",
+    "mobile": "Mobile Applications",
+    "automation": "Automation",
+    "other": "Other Solutions"
+  },
+  "visibility": {
+    "public": "Public",
+    "private": "Private client",
+    "concept": "Concept"
+  },
+  "status": {
+    "live": "Live",
+    "in-progress": "In progress",
+    "completed": "Completed",
+    "concept": "Concept"
+  },
+  "tech": {
+    "label": "Technology",
+    "title": "The tools behind the work.",
+    "intro": "Only technologies I have used in real projects. No percentages, no logos for the sake of logos.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "databases": "Databases",
+      "apis": "APIs & Integrations",
+      "devops": "DevOps & Deployment",
+      "design": "Design & Prototyping"
+    }
+  },
+  "philosophy": {
+    "label": "Philosophy",
+    "statement": "Good software is not just about what it does. It is about how well it solves the problem.",
+    "items": {
+      "1": {
+        "title": "Understand Before Building",
+        "body": "The first deliverable is a clear picture of how the work is actually done today."
+      },
+      "2": {
+        "title": "Architecture Before Complexity",
+        "body": "A sound data model and clear boundaries make features cheaper to add later."
+      },
+      "3": {
+        "title": "Functionality Meets Experience",
+        "body": "A system that works but frustrates its users will not be used."
+      },
+      "4": {
+        "title": "Performance Is a Feature",
+        "body": "Fast screens on ordinary phones and real networks, not only on a developer’s laptop."
+      },
+      "5": {
+        "title": "Build for Growth",
+        "body": "New branches, users and languages should be configuration, not a rewrite."
+      },
+      "6": {
+        "title": "Quality Is Non-Negotiable",
+        "body": "Tests, validation and careful review before anything reaches production."
+      }
+    }
+  },
+  "process": {
+    "label": "Process",
+    "title": "From first question to launch.",
+    "steps": {
+      "1": {
+        "title": "Discovery",
+        "body": "Understand business needs, objectives, users and requirements."
+      },
+      "2": {
+        "title": "Architecture",
+        "body": "Define system structure, database design, APIs and technical decisions."
+      },
+      "3": {
+        "title": "Design",
+        "body": "Create intuitive interfaces and user experiences."
+      },
+      "4": {
+        "title": "Engineering",
+        "body": "Build the frontend, backend, integrations and business logic."
+      },
+      "5": {
+        "title": "Testing",
+        "body": "Validate functionality, performance, reliability and security."
+      },
+      "6": {
+        "title": "Deployment",
+        "body": "Launch, monitor, maintain and keep improving."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Have an Idea? Let’s Build It.",
+    "intro": "Tell me about the project: what it should do, who will use it and where you are today. I reply personally.",
+    "direct": "Direct",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "projectType": "Project type",
+      "selectType": "Select a project type",
+      "budget": "Estimated budget",
+      "optional": "optional",
+      "budgetPlaceholder": "e.g. a range, or “not sure yet”",
+      "details": "Project details",
+      "detailsPlaceholder": "What should the software do, and for whom?",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Thank you. Your message was delivered, and I will reply by email.",
+      "errorGeneric": "Your message could not be sent. Please try again, or email me directly at {email}.",
+      "errorUnavailable": "The contact form is not connected to an email service yet, so your message was not sent. Please email me directly at {email}.",
+      "errorRate": "Too many messages in a short time. Please wait a few minutes, or email me directly at {email}.",
+      "emailMe": "Email me instead",
+      "honeypot": "Leave this field empty",
+      "types": {
+        "web": "Web Application",
+        "erp": "ERP System",
+        "pos": "POS System",
+        "ecommerce": "E-commerce",
+        "mobile": "Mobile Application",
+        "automation": "Automation",
+        "custom": "Custom Software",
+        "other": "Other"
+      },
+      "errors": {
+        "nameMin": "Please enter your full name.",
+        "nameMax": "Name is too long.",
+        "email": "Please enter a valid email address.",
+        "projectType": "Please choose a project type.",
+        "budgetMax": "Please keep this under 120 characters.",
+        "detailsMin": "Please describe the project in at least 20 characters.",
+        "detailsMax": "Please keep the details under 5,000 characters."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Building thoughtful software solutions for real-world challenges.",
+    "navigation": "Navigation",
+    "elsewhere": "Elsewhere",
+    "rights": "All rights reserved."
+  },
+  "project": {
+    "back": "All projects",
+    "category": "Category",
+    "year": "Year",
+    "status": "Status",
+    "visibility": "Visibility",
+    "stack": "Technology stack",
+    "liveDemo": "Visit live site",
+    "source": "Source code",
+    "noLinks": "Private project: code and live system are not public.",
+    "sections": {
+      "overview": "Overview",
+      "problem": "Business problem",
+      "solution": "Proposed solution",
+      "features": "Key features",
+      "architecture": "Architecture & implementation",
+      "screenshots": "Screenshots",
+      "challenges": "Development challenges",
+      "outcome": "Outcome & impact"
+    },
+    "confidential": "Screenshots are not shown for this project to respect client confidentiality.",
+    "awaiting": "Screenshots and a full case study for this project are being prepared.",
+    "prev": "Previous project",
+    "next": "Next project",
+    "openImage": "Open image {index} of {total}",
+    "lightbox": "Image viewer",
+    "close": "Close",
+    "prevImage": "Previous image",
+    "nextImage": "Next image",
+    "notFound": "Project not found"
+  },
+  "projectsPage": {
+    "label": "Index",
+    "title": "Projects",
+    "intro": "Every project, from live public websites to confidential systems built for clients. Filter by the kind of software you need.",
+    "filter": "Filter projects",
+    "empty": "No projects in this category yet."
+  }
+}

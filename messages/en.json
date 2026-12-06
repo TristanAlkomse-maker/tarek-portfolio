@@ -54,7 +54,6 @@
     "facts": {
       "location": "Location",
       "education": "Education",
-      "educationValue": "LL.M. International Law, Belarusian State University",
       "languages": "Languages"
     },
     "stats": {

@@ -30,6 +30,25 @@ export const profile = {
     { name: { en: 'English', ar: 'الإنجليزية' }, level: { en: 'B2', ar: 'B2' } },
     { name: { en: 'Russian', ar: 'الروسية' }, level: { en: 'B2', ar: 'B2' } },
   ],
+  // التعليم: الترتيب هنا هو ترتيب الظهور في قسم «نبذة»
+  education: [
+    {
+      institution: {
+        en: 'Belarusian State University of Informatics and Radioelectronics (BSUIR)',
+        ar: 'جامعة بيلاروسيا الحكومية للمعلوماتية والإلكترونيات الراديوية',
+      },
+      program: { en: 'Computer fundamentals & Russian language', ar: 'أساسيات الحاسب الآلي واللغة الروسية' },
+      years: '2014 – 2015',
+    },
+    {
+      institution: { en: 'Belarusian State University', ar: 'جامعة بيلاروسيا الحكومية' },
+      program: {
+        en: 'LL.M. International Law & International Relations',
+        ar: 'ماجستير القانون الدولي والعلاقات الدولية',
+      },
+      years: '2015 – 2016',
+    },
+  ],
 } as const;
 
 /**

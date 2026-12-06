@@ -45,7 +45,15 @@ export function About() {
               </div>
               <div className="grid grid-cols-3 gap-4 border-b border-line py-5">
                 <dt className="eyebrow pt-1 text-muted">{t('facts.education')}</dt>
-                <dd className="col-span-2 text-fg">{t('facts.educationValue')}</dd>
+                <dd className="col-span-2 space-y-4">
+                  {profile.education.map((e) => (
+                    <div key={e.institution.en}>
+                      <p className="leading-snug text-fg">{e.institution[locale]}</p>
+                      <p className="mt-1 text-sm leading-snug text-muted">{e.program[locale]}</p>
+                      <p className="mt-1 text-xs text-gold-ink"><span dir="ltr">{e.years}</span></p>
+                    </div>
+                  ))}
+                </dd>
               </div>
               <div className="grid grid-cols-3 gap-4 border-b border-line py-5">
                 <dt className="eyebrow pt-1 text-muted">{t('facts.languages')}</dt>

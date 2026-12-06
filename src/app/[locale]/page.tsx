@@ -38,7 +38,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     email: `mailto:${profile.email}`,
     ...(profile.whatsapp ? { telephone: `+${profile.whatsapp}` } : {}),
     address: { '@type': 'PostalAddress', addressLocality: loc === 'ar' ? 'طرابلس' : 'Tripoli', addressCountry: 'LY' },
-    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Belarusian State University' },
+    alumniOf: [
+      { '@type': 'CollegeOrUniversity', name: 'Belarusian State University of Informatics and Radioelectronics' },
+      { '@type': 'CollegeOrUniversity', name: 'Belarusian State University' },
+    ],
     knowsLanguage: ['ar', 'en', 'ru'],
     knowsAbout: technologies.map((x) => x.name),
     sameAs: [profile.github, profile.linkedin].filter(Boolean),
